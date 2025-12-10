@@ -1,0 +1,1 @@
+# -c-program-of-implementation-of-linked-list-into-stack.cpp
